@@ -1,0 +1,22 @@
+{
+  "_comment": "Defaults for CZX Web Kit. Keys starting with '_' are ignored.",
+  "timeout": 10.0,
+  "rate_limit": 2.0,
+  "concurrency": 3,
+  "max_response_bytes": 2000000,
+  "max_redirects": 5,
+  "retries": 2,
+  "backoff_base": 0.5,
+  "verify_tls": true,
+  "formats": ["html", "json", "csv"],
+  "allowlist": [],
+  "denylist": [],
+  "allow_private_targets": false,
+  "include_subdomains": true,
+  "dkim_selectors": [],
+  "require_confirmation": true,
+  "nvd_enabled": false,
+  "osv_enabled": false,
+  "cve_cache_ttl_hours": 24,
+  "tls_expiry_warn_days": 30
+}
